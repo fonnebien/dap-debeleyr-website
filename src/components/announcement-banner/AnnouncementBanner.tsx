@@ -68,23 +68,36 @@ export function AnnouncementBanner(): JSX.Element | null {
           {expanded && (
             <div id="mededeling-tekst" className={styles.full}>
               <p>Beste klanten,</p>
+              <p>Gedurende de eindejaarsperiode zal de praktijk gesloten zijn op volgende dagen:</p>
+              <ul>
+                <li>
+                  Vrijdag <strong>18 december</strong>: <strong>GESLOTEN o.w.v. stocktelling</strong>. Wij zijn die dag
+                  NIET bereikbaar. U kan een boodschap inspreken op het antwoordapparaat, wij bellen zo snel mogelijk
+                  terug.
+                </li>
+                <li>
+                  Donderdag <strong>24 december</strong>: <strong>GESLOTEN vanaf 12u00</strong>
+                </li>
+                <li>
+                  Vrijdag <strong>25 december</strong>: <strong>KERSTDAG: GESLOTEN</strong>
+                </li>
+                <li>
+                  Donderdag <strong>31 december</strong>: <strong>GESLOTEN vanaf 12u00</strong>
+                </li>
+                <li>
+                  Vrijdag <strong>01 januari 2027</strong>: <strong>GESLOTEN</strong>
+                </li>
+              </ul>
               <p>
-                Op 23/07/2026 moet ik een operatie ondergaan aan mijn linker hand. Dit betekent dat ikzelf niets zal
-                mogen/kunnen doen de volgende 3 maand.
+                Voor zeer dringende gevallen kan u wel terecht bij de collega van wacht. Het nummer van de wachtdienst
+                staat op het antwoordapparaat.
               </p>
               <p>
-                Mijn collega’s Katrijn en Kimberly vangen mijn afwezigheid op en zullen jullie huisdieren met evenveel
-                kunde en liefde behandelen. Jammer genoeg zal hierdoor de wachttijd voor routinecontroles en vaccinaties
-                langer zijn dan normaal.
+                Langs deze weg willen wij jullie allen een heel fijn jaareinde en een spetterend begin van 2027 wensen!
               </p>
-              <p>
-                Hou hiermee zeker rekening als jullie huisdier ook mee op vakantie gaat. Zieke dieren en spoedgevallen
-                proberen zij zeker de dag zelf, ten laatste de volgende dag, te helpen. In deze periode zal de praktijk
-                open zijn tot 18.30.
-              </p>
-              <p>Gelieve hiermee rekening te houden voor het ophalen van voeding en/of medicatie.</p>
-              <p>Bedankt voor jullie begrip!</p>
-              <p>Ingrid</p>
+              <p>Het team van DAP De Beleyr,</p>
+              <p>Ingrid, Katrijn en Kimberly</p>
+              <p>Julie, Niels en Koen</p>
             </div>
           )}
         </div>
