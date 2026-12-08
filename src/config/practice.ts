@@ -14,8 +14,7 @@ export const practice = {
 
 /** Banner verdwijnt automatisch na deze datum (YYYY-MM-DD, laatste dag inbegrepen, Belgische tijd). */
 export const announcement = {
-  id: 'mededeling-2026',
-  endDate: '2026-10-23',
-  summary:
-    'Na een operatie aan mijn hand nemen Katrijn en Kimberly de consultaties over. De wachttijd voor routinecontroles en vaccinaties is tijdelijk langer, spoedgevallen helpen we steeds dezelfde of de volgende dag.',
+  id: 'kerstregeling-2026',
+  endDate: '2027-01-04',
+  summary: 'Gedurende de eindejaarsperiode zal de praktijk gesloten zijn op bepaalde dagen',
 } as const;

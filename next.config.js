@@ -1,4 +1,11 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {}
+const nextConfig = {
+  images: {
+    qualities: [75, 80],
+  },
+  experimental: {
+    agentUpgrade: "security",
+  },
+};
 
-module.exports = nextConfig
+module.exports = nextConfig;
